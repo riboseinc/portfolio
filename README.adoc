@@ -1,0 +1,53 @@
+= Ribose Portfolio Registry
+
+The machine-readable inventory of Ribose's open-technology portfolio,
+consumed by www.ribose.com (and any network site) to render Products,
+Technologies, suite pages, and metrics.
+
+== Model
+
+Platform -> Domain -> Suite -> Software
+
+* **Platform** (`platforms.yaml`): an offering assembled from suites.
+* **Domain** (`domains.yaml`): grouping axis for findability.
+* **Suite** (`suites.yaml`): a brand -- usually one GitHub org plus a
+  site -- containing many softwares. Some suites (riffol, cryptode,
+  nereon, retrace, bacman) live inside the `riboseinc` org.
+* **Software**: an individual tool inside a suite. Only notable
+  softwares are curated here; full inventories derive from the orgs.
+
+== Provenance
+
+Softwares were seeded from the GitHub API on 2026-08-30 (top repos by
+stars, active only). Descriptions are upstream's. Entries marked
+`curated: false` still need human review; entries with `todo:` notes
+need facts only Ribose can confirm.
+
+== Conventions
+
+* `powers` references platform ids in `platforms.yaml`.
+* `uses` references other suite ids (trust/consumption relationships).
+* `org` is the GitHub org slug; `site` the suite's own website, if any
+  (`todo:` markers until the fact is confirmed).
+* `curated: true` marks human-reviewed entries; `deprecated: true`
+  marks retired suites kept for historical accuracy and news filtering.
+* Ids are kebab-case and stable; URLs on the hub are built from them.
+
+== Package
+
+The registry is consumed as the npm package `@riboseinc/portfolio`,
+installed from git tags (e.g. `github:riboseinc/portfolio#v1.0.0`);
+www.ribose.com pins it in `hub/package.json`.
+
+----
+npm run validate   # schema + cross-reference integrity + review report
+npm run build      # regenerate index.js from the YAML sources
+npm test           # validate + build + generated-file freshness check
+----
+
+`index.js` is generated (never edit; edit the YAML and rebuild) and
+`index.d.ts` is the hand-maintained type surface. Validation reports
+`curated: false` entries as a review backlog without failing. Versions
+are tagged `vX.Y.Z` by the maintainer; CI (`.github/workflows/ci.yml`)
+validates every push, and `.github/workflows/nightly.yml` checks org
+and site liveness, opening an issue on failures.

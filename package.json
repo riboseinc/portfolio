@@ -1,0 +1,29 @@
+{
+  "name": "@riboseinc/portfolio",
+  "version": "1.0.0",
+  "description": "Machine-readable inventory of the Ribose open-technology portfolio: platforms, domains, suites",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "platforms.yaml",
+    "domains.yaml",
+    "suites.yaml"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run validate && npm run build && git diff --exit-code -- index.js"
+  },
+  "private": false,
+  "devDependencies": {
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}
