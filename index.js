@@ -542,6 +542,33 @@ export const suites = [
     ]
   },
   {
+    "id": "rhoella",
+    "name": "Rhoella",
+    "domain": "language",
+    "org": "rhoella",
+    "site": "https://www.rhoella.org",
+    "tagline": "Minimal Fluent (FTL) engine for Metanorma — one semantic, four runtimes",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "rhoella",
+        "note": "Ruby reference implementation; generates the conformance vectors; published gem"
+      },
+      {
+        "name": "rhoella-py",
+        "note": "Python implementation"
+      },
+      {
+        "name": "rhoella-rs",
+        "note": "Rust implementation"
+      },
+      {
+        "name": "rhoella-ts",
+        "note": "TypeScript, wasm-deployable pure core"
+      }
+    ]
+  },
+  {
     "id": "plurimath",
     "name": "Plurimath",
     "domain": "scientific-notation",
