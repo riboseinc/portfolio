@@ -456,6 +456,33 @@ export const suites = [
     ]
   },
   {
+    "id": "kaleidl",
+    "name": "Kaleidl",
+    "domain": "modelling",
+    "org": "kaleidl",
+    "site": "https://www.kaleidl.org",
+    "tagline": "LADL — declarative label auto-assignment for documentation (MN 112)",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "kaleidl",
+        "note": "Ruby runtime — parses labeling style profiles, evaluates them against content trees (MN 112)"
+      },
+      {
+        "name": "kaleidl-py",
+        "note": "Python implementation"
+      },
+      {
+        "name": "kaleidl-rs",
+        "note": "Rust implementation"
+      },
+      {
+        "name": "kaleidl-ts",
+        "note": "TypeScript implementation"
+      }
+    ]
+  },
+  {
     "id": "interscript",
     "name": "Interscript",
     "domain": "language",
