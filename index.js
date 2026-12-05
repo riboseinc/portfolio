@@ -337,6 +337,21 @@ export const suites = [
     ]
   },
   {
+    "id": "ceradoc",
+    "name": "Ceradoc",
+    "domain": "standards",
+    "org": "ceradoc",
+    "site": "https://www.ceradoc.org",
+    "tagline": "AsciiDoc and Markdown parsed into one canonical CoreModel — the seal of interoperable document information",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "ceradoc",
+        "note": "canonical CoreModel parser/writer for AsciiDoc and Markdown (coradoc successor)"
+      }
+    ]
+  },
+  {
     "id": "edoxen",
     "name": "Edoxen",
     "domain": "sdo-governance",
@@ -366,6 +381,21 @@ export const suites = [
       {
         "name": "bipm-resolutions",
         "note": "BIPM resolutions deployment"
+      }
+    ]
+  },
+  {
+    "id": "conormis",
+    "name": "Conormis",
+    "domain": "sdo-governance",
+    "org": "conormis",
+    "site": "https://www.conormis.com",
+    "tagline": "The digital SDO-in-a-box — committees, documents, ballots, meetings",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "platform",
+        "note": "operational platform for standards developing organizations and national standards bodies (app.conormis.com)"
       }
     ]
   },
@@ -637,12 +667,75 @@ export const suites = [
     "name": "AsciiChem",
     "domain": "scientific-notation",
     "org": "asciichem",
-    "site": "https://asciichem.github.io",
+    "site": "https://www.asciichem.org",
     "tagline": "ASCII syntax for chemistry, as AsciiMath is for math",
+    "curated": true,
     "softwares": [
       {
         "name": "asciichem-ruby",
         "note": "atoms, molecules, bonds, reactions, electron configurations parsed to a semantic model; renders MathML, HTML, LaTeX, SVG"
+      }
+    ]
+  },
+  {
+    "id": "logifos",
+    "name": "Logifos",
+    "domain": "scientific-notation",
+    "org": "logifos",
+    "site": "https://www.logifos.org",
+    "tagline": "A Rust math formula engine with Ruby, TypeScript, and Python runtimes",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "logifos-rs",
+        "note": "Rust engine (scaffold — nothing released yet)"
+      },
+      {
+        "name": "logifos-ruby",
+        "note": "Ruby runtime (scaffold)"
+      },
+      {
+        "name": "logifos-ts",
+        "note": "TypeScript runtime (scaffold)"
+      },
+      {
+        "name": "logifos-python",
+        "note": "Python runtime (scaffold)"
+      },
+      {
+        "name": "logifos-testsuite",
+        "note": "conformance testsuite"
+      }
+    ]
+  },
+  {
+    "id": "chemomer",
+    "name": "Chemomer",
+    "domain": "scientific-notation",
+    "org": "chemomer",
+    "site": "https://www.chemomer.org",
+    "tagline": "A native InChI engine in Rust",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "chemomer",
+        "note": "InChI (IUPAC chemical identifier) engine in Rust"
+      },
+      {
+        "name": "chemomer-py",
+        "note": "Python bindings"
+      },
+      {
+        "name": "chemomer-ts",
+        "note": "TypeScript bindings"
+      },
+      {
+        "name": "chemomer-ruby",
+        "note": "Ruby bindings"
+      },
+      {
+        "name": "inchi-tests",
+        "note": "conformance test corpus"
       }
     ]
   },
@@ -744,6 +837,7 @@ export const suites = [
     "org": "leptris",
     "site": "https://www.leptris.org",
     "tagline": "XML, TOML & YAML at library speed",
+    "curated": true,
     "softwares": [
       {
         "name": "leptris",
@@ -861,11 +955,42 @@ export const suites = [
     ]
   },
   {
+    "id": "etassia",
+    "name": "Etassia",
+    "domain": "graphics-layout",
+    "org": "etassia",
+    "site": "https://www.etassia.org",
+    "tagline": "Diagram generation languages (Mermaid) interpreted to SVG in pure Ruby",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "etassia",
+        "note": "pure Ruby interpreter: diagram definition syntax to SVG"
+      },
+      {
+        "name": "etassia-rs",
+        "note": "Rust implementation"
+      },
+      {
+        "name": "etassia-py",
+        "note": "Python implementation"
+      },
+      {
+        "name": "etassia-ts",
+        "note": "TypeScript implementation"
+      },
+      {
+        "name": "etassia-grammar",
+        "note": "diagram syntax grammars"
+      }
+    ]
+  },
+  {
     "id": "serialbench",
     "name": "Serialbench",
     "domain": "infrastructure",
     "org": "serialbench",
-    "site": "https://serialbench.github.io",
+    "site": "https://www.serialbench.org",
     "tagline": "Ruby serialization library performance benchmarker",
     "curated": true,
     "softwares": [
@@ -1116,8 +1241,9 @@ export const suites = [
     "name": "Engyon",
     "domain": "security-compliance",
     "org": "engyon",
-    "site": "https://engyon.github.io",
+    "site": "https://www.engyon.org",
     "tagline": "Document confidentiality and provenance for collaborative text",
+    "curated": true,
     "uses": [
       "confium"
     ],
