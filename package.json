@@ -1,6 +1,6 @@
 {
   "name": "@riboseinc/portfolio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Machine-readable inventory of the Ribose open-technology portfolio: platforms, domains, suites",
   "type": "module",
   "main": "./index.js",
