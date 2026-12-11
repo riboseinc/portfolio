@@ -174,7 +174,7 @@ export const suites = [
     "name": "Relaton",
     "domain": "standards",
     "org": "relaton",
-    "site": "https://www.relaton.com",
+    "site": "https://www.relaton.org",
     "tagline": "Interoperable bibliographic information",
     "powers": [
       "metanorma"
@@ -517,7 +517,7 @@ export const suites = [
     "name": "Interscript",
     "domain": "language",
     "org": "interscript",
-    "site": "https://interscript.com",
+    "site": "https://interscript.org",
     "tagline": "Deterministic, interoperable transliteration",
     "softwares": [
       {
