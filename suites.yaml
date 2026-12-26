@@ -591,3 +591,135 @@ suites:
     tagline: Discontinued cloud collaboration platform (2012-2023)
     curated: true
     softwares: []
+
+  # ---- new project suites (registered 2026-12-25) ----
+  - id: eikogram
+    name: Eikogram
+    domain: graphics-layout
+    org: eikogram
+    site: https://www.eikogram.org
+    tagline: The Eikogram Drawing Model — the format-free vector super-model behind the claricle document-graphics engines (SVG, PDF, CGM, EMF/WMF, PostScript)
+    curated: true
+    softwares:
+      - { name: eikogram, note: "the Eikogram Drawing Model: format-free vector super-model" }
+      - { name: eikogram-ruby, note: "the eikogram command: validate SVG, PDF, CGM, EMF and PostScript/EPS files" }
+      - { name: eikogram-pdf-ruby, note: "pdfrb: pure-Ruby PDF parser and Arlington-model-driven serializer" }
+      - { name: eikogram-cgm-ruby, note: "CGM (ISO/IEC 8632) metafile model and WebCGM 2.1 validation" }
+      - { name: eikogram-emf-ruby, note: "EMF, EMF+ and WMF metafile model and conversion" }
+      - { name: eikogram-postscript-ruby, note: "PostScript/EPS model and parser" }
+      - { name: eikogram-svg-conform, note: "SVG conformance validation and remediation" }
+
+  - id: eikopixel
+    name: Eikopixel
+    domain: graphics-layout
+    org: eikopixel
+    site: https://www.eikopixel.org
+    tagline: "The Eikogram Pixel Model — the format-free raster super-model: a pixel Surface with ToSurface/FromSurface projections and a shared LossReport"
+    curated: true
+    softwares:
+      - { name: eikopixel, note: "raster super-model: the Surface, projection traits and LossReport" }
+      - { name: eikopixel-png, note: "PNG chunk-tree model: strict decode, pixel surface, byte-faithful serializer" }
+      - { name: eikopixel-dib, note: "Windows DIB model: header zoo, pixel decode and serializer" }
+      - { name: eikopixel-ruby, note: "the eikopixel command: validate PNG, MNG and JNG streams from Ruby" }
+      - { name: eikopixel-png-ruby, note: "Eikopixel::Png — pure-Ruby PNG validator with 47 chunk validators and six profiles" }
+
+  - id: eikomatrix
+    name: Eikomatrix
+    domain: graphics-layout
+    org: eikomatrix
+    site: https://www.eikomatrix.org
+    tagline: The Eikomatrix Matrix Symbol Model — the format-free 2-D matrix-symbol super-model behind the QR Code, Micro QR and rMQR engines
+    curated: true
+    softwares:
+      - { name: eikomatrix, note: "matrix-symbol super-model: the Matrix module grid, quiet zone, ToMatrix/FromMatrix, LossReport" }
+      - { name: eikomatrix-qr, note: "QR Code (ISO/IEC 18004) and rMQR (ISO/IEC 23941) encoder and decoder — Rust core" }
+      - { name: eikomatrix-qr-ruby, note: "Ruby bindings via Magnus" }
+      - { name: eikomatrix-qr-py, note: "Python bindings via PyO3" }
+      - { name: eikomatrix-qr-ts, note: "TypeScript bindings via wasm-bindgen" }
+      - { name: eikomatrix-ruby, note: "the eikomatrix validate command (matrix symbol files and PNG projections)" }
+
+  - id: selagraph
+    name: Selagraph
+    domain: modelling
+    org: selagraph
+    site: https://www.selagraph.org
+    tagline: A model-authoring language with two modes — markup documents with declared semantics, and interpretive documents that compute over their own model (a Ceradoc format)
+    curated: true
+    softwares:
+      - { name: selagraph, note: "the design statement and the reference corpus (rice.sel, a full standard written in the syntax)" }
+      - { name: docs, note: "Selagraph specifications — the syntax and the grammar reference, published at selagraph.org/docs" }
+
+  - id: moxml
+    name: Moxml
+    domain: data
+    org: moxml
+    site: https://www.moxml.org
+    tagline: One serializer engine for XML, JSON, TOML and YAML — one processing model over the leptris, yeptris and teptris engines, with runtimes for Ruby, Rust, Python, TypeScript and C
+    curated: true
+    softwares:
+      - { name: moxml-ruby, note: "reference implementation and processing-model source of truth" }
+      - { name: moxml-rs, note: "Rust runtime over leptris-rs" }
+      - { name: moxml-py, note: "Python runtime (PyO3)" }
+      - { name: moxml-ts, note: "TypeScript runtime over leptris-wasm" }
+      - { name: moxml-c, note: "C library (C ABI) — roadmap" }
+      - { name: moxml-testsuite, note: "shared conformance dataset: 177 cases across seven families" }
+      - { name: canon, note: "canonical forms, digests and semantic comparison (canon-rs, canon-py, canon-ts)" }
+
+  - id: limnium
+    name: Limnium
+    domain: infrastructure
+    org: limnium
+    site: https://www.limnium.org
+    tagline: Time Machine-class backup without the compromises — content-addressed, deduplicated, encrypted, multi-tier vaults and access
+    curated: true
+    softwares:
+      - { name: limnium, note: "backup engine: limniumd, the GUI and CLI, LimniFS vault images, integrity and tiering" }
+
+  - id: semalume
+    name: Semalume
+    domain: language
+    org: semalume
+    site: https://www.semalume.org
+    tagline: Semantic syntax highlighting, open and portable — Sema classification over PARG grammar artifacts, one Rust engine, Ruby/Python/TypeScript runtimes
+    curated: true
+    softwares:
+      - { name: semalume-rs, note: "the engine: PARG-backed code grammars, semantic token streams, wasm/FFI bindings" }
+      - { name: semalume-ruby, note: "Ruby runtime via Magnus" }
+      - { name: semalume-py, note: "Python runtime via PyO3" }
+      - { name: semalume-ts, note: "TypeScript runtime over the wasm bundle" }
+      - { name: grammars, note: "code-language grammar registry and sealed artifacts" }
+      - { name: themes, note: "semantic-scope theme artifacts and CSS/PDF/ANSI presets" }
+
+  - id: unidpp
+    name: UniDPP
+    domain: standards
+    org: unidpp
+    site: https://www.unidpp.org
+    tagline: The Digital Product Passport framework — passport model, typed event log, trust and interoperability gateways for the ISO/IEC JTC 5 DPP
+    curated: true
+    softwares:
+      - { name: unidpp-core, note: "passport model, typed event log, transformation algebra, Tier-A offline packs" }
+      - { name: unidpp-rb, note: "Ruby gem (lutaml-model core, FERIN registry client)" }
+      - { name: unidpp-ts, note: "TypeScript libraries: model, resolver, client, verify" }
+      - { name: unidpp-issuer, note: "passport lifecycle issuer with real signature events" }
+      - { name: unidpp-gateway, note: "interop gateway: UNTP and EN 18222 renderings of the same core" }
+      - { name: unidpp-server, note: "the whole estate as one process, one port, one data root" }
+      - { name: unidpp-cloud, note: "Cloudflare Workers deployment (unidpp-worker, unidpp-cloud)" }
+
+  - id: oimlsmart
+    name: OIML SMART
+    domain: standards
+    org: oimlsmart
+    site: https://www.oimlsmart.org
+    tagline: The OIML SMART public front door — executable Recommendations, SMART measuring instruments, the certificate corpus and the Bulletin archive
+    curated: true
+    softwares:
+      - { name: oimlsmart.github.io, note: "the public front door and the docs federation directory" }
+      - { name: recs, note: "published, expert-authored executable OIML Recommendations" }
+      - { name: smi, note: "SMART Measuring Instruments: physical instruments with a SMART digital twin" }
+      - { name: studio, note: "viewing and authoring SMART Recommendations" }
+      - { name: certificates, note: "the OIML-CS certificate corpus browser" }
+      - { name: bulletin, note: "the OIML Bulletin digitalization platform (every issue since 1960)" }
+      - { name: publications, note: "OIML publications archive: bibliographic data (Relaton YAML) and PDFs" }
+      - { name: resolutions, note: "CIML resolutions and council decisions, bilingual (en/fr)" }
+      - { name: cnml, note: "cryptographically-signed, machine-verifiable certificate format on Confium Mode 3" }
