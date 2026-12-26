@@ -356,7 +356,7 @@ export const suites = [
     "name": "Edoxen",
     "domain": "sdo-governance",
     "org": "edoxen",
-    "site": "https://edoxen.github.io",
+    "site": "https://www.edoxen.org",
     "tagline": "Resolutions, decisions, and meetings for standards bodies",
     "powers": [
       "primmel-digital-cab"
@@ -1638,6 +1638,75 @@ export const suites = [
       {
         "name": "cnml",
         "note": "cryptographically-signed, machine-verifiable certificate format on Confium Mode 3"
+      }
+    ]
+  },
+  {
+    "id": "unitsml",
+    "name": "UnitsML",
+    "domain": "scientific-notation",
+    "org": "unitsml",
+    "site": "https://www.unitsml.org",
+    "tagline": "Unambiguous models for scientific units of measure — the UnitsML and UnitsDB standards with Ruby, Python and TypeScript runtimes",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "unitsdb",
+        "note": "the units database (units, prefixes, dimensions, quantities, currencies)"
+      },
+      {
+        "name": "unitsml-ruby",
+        "note": "UnitsML for Ruby"
+      },
+      {
+        "name": "unitsml-ts",
+        "note": "UnitsML in TypeScript (native port on the asciiunits-ts PARG runtime)"
+      },
+      {
+        "name": "unitsml-py",
+        "note": "unitsml-python (Plurimath ecosystem runtime)"
+      },
+      {
+        "name": "asciiunits",
+        "note": "the asciiunits PARG artifact and runtimes (Ruby, Python, TypeScript)"
+      },
+      {
+        "name": "unitsdb-locale",
+        "note": "units formatting and localisation model: schema, provider contract, conformance"
+      },
+      {
+        "name": "schemas",
+        "note": "UnitsML schemas"
+      }
+    ]
+  },
+  {
+    "id": "signatif",
+    "name": "Signatif",
+    "domain": "security-compliance",
+    "org": "signatif",
+    "site": "https://www.signatif.org",
+    "tagline": "A CalConnect standard — an open framework for sealing, delegating and verifying artifacts in regulated industries: evidence, not faith",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "signatif.github.io",
+        "note": "the Signatif framework: verification principles, comparison, requirements, schemes, domains and implementations"
+      }
+    ]
+  },
+  {
+    "id": "sinocrypt",
+    "name": "SinoCrypt",
+    "domain": "security-compliance",
+    "org": "sinocrypt",
+    "site": "https://www.sinocrypt.org",
+    "tagline": "Unofficial bilingual (zh/en) reference publications of the Chinese commercial cryptography standards — SM2, SM3, SM4 and SM9",
+    "curated": true,
+    "softwares": [
+      {
+        "name": "docs",
+        "note": "bilingual reference publications of the GM/T and GB/T cryptography standards"
       }
     ]
   }
