@@ -267,11 +267,11 @@ suites:
     tagline: A Rust math formula engine with Ruby, TypeScript, and Python runtimes
     curated: true
     softwares:
-      - { name: logifos-rs, note: "Rust engine (scaffold — nothing released yet)" }
-      - { name: logifos-ruby, note: "Ruby runtime (scaffold)" }
-      - { name: logifos-ts, note: "TypeScript runtime (scaffold)" }
-      - { name: logifos-python, note: "Python runtime (scaffold)" }
-      - { name: logifos-testsuite, note: "conformance testsuite" }
+      - { name: logifos-rs, note: "Rust engine: the logifos facade with logifos-model, logifos-layout, logifos-svg, logifos-json (crates.io 0.1.5)" }
+      - { name: logifos-ruby, note: "Ruby gem 0.1.47 — MRI extension over logifos-ffi" }
+      - { name: logifos-ts, note: "TypeScript runtime 0.1.38 — wasm over the bundled verified artifact" }
+      - { name: logifos-python, note: "Python runtime 0.1.38 — PyO3 extension, ctypes tier" }
+      - { name: logifos-testsuite, note: "conformance testsuite — shared fixtures and scoreboard corpora" }
 
   - id: chemomer
     name: Chemomer
@@ -707,3 +707,35 @@ suites:
       - { name: unidpp-cloud, note: "Cloudflare Workers deployment (unidpp-worker, unidpp-cloud)" }
 
   # ---- remaining live project suites (registered 2026-12-26) ----
+
+  - id: expressir
+    name: Expressir
+    domain: modelling
+    org: expressir
+    site: https://www.expressir.org
+    tagline: One EXPRESS engine, every language — the ISO 10303-11 schema and ISO 10303-21 population engine, a single Rust core shipped for Ruby, Python, TypeScript/wasm, C and Rust
+    curated: true
+    softwares:
+      - { name: expressir-rs, note: "the Rust core: EXPRESS parser, model extraction, wire JSON, stable C ABI (expr_*)" }
+      - { name: expressir, note: "Ruby gem: the full EXPRESS toolkit and CLI" }
+      - { name: expressir-py, note: "Python runtime: ctypes over the C ABI, PyO3 wheel" }
+      - { name: expressir-ts, note: "TypeScript/wasm runtime: @expressir/expressir for browsers and Node" }
+      - { name: expressir-java, note: "Java parser generated from the grammar" }
+      - { name: expressir-grammar, note: "the EXPRESS (ISO 10303-11) grammar contract, artifact and conformance corpus" }
+      - { name: docs, note: "Expressir guides and reference, published at expressir.org/guide" }
+
+  - id: precono
+    name: Precono
+    domain: data
+    org: precono
+    site: https://www.precono.org
+    tagline: One herald for every message — the shared core data model for harmonized diagnostics and logging channels in multi-library toolchains
+    curated: true
+    softwares:
+      - { name: precono-schema, note: "single source of truth: JSON Schema, enums, dictionary, profile fragments" }
+      - { name: precono-testsuite, note: "shared cross-runtime conformance vectors (137 cases, schema 0.1.0)" }
+      - { name: precono-rs, note: "Rust engine: serde models, embedded schema validation, profile lint and registry" }
+      - { name: precono-ruby, note: "Ruby gem: frozen, Ractor-shareable Data value objects, stdlib only" }
+      - { name: precono-python, note: "Python package: frozen dataclasses, stdlib validation" }
+      - { name: precono-ts, note: "TypeScript package: typed models and parse/serialize functions" }
+      - { name: docs, note: "Precono Specifications (PS 0001), published at precono.org/docs" }
